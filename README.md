@@ -2,7 +2,7 @@
 
 [![make.fun · u-jackxyz72-forgot-your-password-again-the-one-line-99715355](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355.svg)](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
 
-This repository holds my entry for the make.fun bounty **The Cat Knows It** (u-jackxyz72-forgot-your-password-again-the-one-line-99715355), deadline 2026-12-29 04:00 Asia/Shanghai, $2 pool, 1 places paid.
+This is my submission to the make.fun bounty **The Cat Knows It** (u-jackxyz72-forgot-your-password-again-the-one-line-99715355), closing 2026-12-29 04:00 Asia/Shanghai. The pool is $2, with 1 places paid.
 
 > I changed it after the breach scare to something unforgettable, then forgot it; only my cat, who walked on the keyboard, knows it now.
 
